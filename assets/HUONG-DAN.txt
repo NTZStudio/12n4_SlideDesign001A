@@ -1,0 +1,8 @@
+Chép ảnh .jpg (ảnh ngang) vào thư mục này, đặt đúng tên:
+ban-than.jpg    -> slide 5
+gia-dinh.jpg    -> slide 6
+tap-the.jpg     -> slide 7
+hoc-tap.jpg     -> slide 9
+ung-xu.jpg      -> slide 10
+moi-truong.jpg  -> slide 12
+nen1.jpg ... nen9.jpg là 9 ảnh nền; thay file cùng tên để đổi nền. Thiếu ảnh nào thì slide đó vẫn chạy bình thường.

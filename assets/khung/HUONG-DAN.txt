@@ -1,0 +1,1 @@
+Ảnh ngang .jpg, đặt tên theo số slide: 01.jpg, 02.jpg ... 20.jpg. Thiếu ảnh nào thì khung slide đó lấy ảnh nền.
