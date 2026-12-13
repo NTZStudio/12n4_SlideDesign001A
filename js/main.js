@@ -424,7 +424,74 @@
 
   // ----- slide câu hỏi: 6 mảnh ghép -----
   var QI=14,QD=[0,0,0,0,0,0],QO=-1,eh=0;
-  var QZ=[ { "q": "Trưởng nhóm đã báo trước là bận và nhờ bạn P thay họp, P đồng ý nhưng quên. Nhóm phải làm lại bài. Ai có trách nhiệm chính?", "o": [ "Trưởng nhóm, vì là người đứng đầu nên phải chịu hậu quả chung", "P, vì đã nhận lời thay trưởng nhóm nên việc đó là của P", "Cả nhóm chia đều, vì bài chung thì lỗi cũng là lỗi chung", "Không ai cả, vì P quên chứ không hề cố ý bỏ buổi họp" ], "a": 1, "e": "P đã chủ động nhận lời nên trách nhiệm thuộc về P; quên không xóa được cam kết. Trưởng nhóm chỉ nên rút kinh nghiệm cách giao việc." }, { "q": "A đọc lại ghi chú 5 lần và thấy mình \"nhớ hết\". B cất sách, tự viết lại những gì nhớ rồi đối chiếu. B được điểm cao hơn. Vì sao?", "o": [ "B dành nhiều thời gian ôn hơn nên nhớ được nhiều kiến thức hơn", "Viết tay luôn hiệu quả hơn đọc, dù học theo cách nào đi nữa", "Việc tự kiểm tra làm lộ ra những chỗ hổng để mình kịp sửa lại", "A nhớ hết nhưng bị áp lực phòng thi làm ảnh hưởng bài làm" ], "a": 2, "e": "Đọc lại chỉ tạo cảm giác quen thuộc. Tự kiểm tra cho thấy mình chưa biết gì để sửa, đó là ý thức học tập thật sự." }, { "q": "Bạn bị cô hỏi bài và nhận ra mình đã chép bài của bạn cùng bàn. Cách nào thể hiện trách nhiệm đầy đủ nhất?", "o": [ "Nhận đã chép, xin làm lại và báo cho bạn kia biết để sửa", "Xin lỗi cô vì chưa làm kỹ rồi hứa lần sau sẽ cố gắng hơn", "Im lặng nhận điểm thấp và không nhắc đến bạn để giữ tình bạn", "Nói thật hết và nêu rõ bạn kia cũng chép của người khác nữa" ], "a": 0, "e": "Nhận lỗi trung thực, sửa việc đã sai và xử lý phần liên quan là đủ. Xin lỗi chung chung, che giấu hay đổ lỗi đều thiếu." }, { "q": "Nhóm đùa với T: \"Mày giỏi mỗi môn ngồi một mình\". T cười theo nhưng mấy hôm sau ít nói hẳn. Dấu hiệu nào cho thấy câu đùa đã quá giới hạn?", "o": [ "T đã cười theo nên rõ ràng câu đùa không có vấn đề gì cả", "Nhóm chỉ đùa chứ không có ý xấu nên không cần xét lại gì", "T cần học cách chịu đùa nhiều hơn để hòa nhập với tập thể", "Hành vi của em T thay đổi kéo dài sau câu đùa đó vài ngày" ], "a": 3, "e": "Tiếng cười xã giao có thể che giấu tổn thương. Thay đổi kéo dài ở người nghe đáng tin hơn phản ứng tại chỗ." }, { "q": "Lớp có nội quy \"mỗi người tự dọn chỗ mình\" nhưng sàn ngày càng bẩn, dù ai cũng nói mình luôn dọn. Điều gì giải thích hợp lý nhất?", "o": [ "Vài bạn nói dối nên cần tìm ra và xử phạt để làm gương", "Khu vực chung không thuộc \"chỗ mình\" của riêng một ai cả", "Nội quy quá dễ nên không ai coi trọng và thực hiện nghiêm", "Cần thêm lịch trực nhật và phạt nặng hơn để mọi người sợ" ], "a": 1, "e": "Khi trách nhiệm chỉ gắn với phạm vi riêng, vùng chung bị bỏ trống. Cần giao rõ phần chung, không chỉ siết hay tìm người sai." }, { "q": "Một bạn đề xuất đổi cách báo cáo nhóm khác hẳn truyền thống của lớp. Điều kiện nào cần nhất để \"nghĩ khác, làm khác\" có giá trị?", "o": [ "Có mục tiêu rõ ràng, thử ở quy mô nhỏ và đo được kết quả", "Cách mới phải thật độc đáo và khác biệt với mọi lớp khác", "Được đa số các bạn trong lớp ủng hộ trước khi bắt đầu thử", "Do bạn học giỏi nhất lớp đề xuất thì mới có đủ uy tín" ], "a": 0, "e": "Khác biệt chỉ là phương tiện. Giá trị đến từ mục tiêu rõ, thử nghiệm kiểm chứng được và sẵn sàng bỏ nếu không hiệu quả." } ];
+  var QZ=[
+  {
+    "q": "Sống có trách nhiệm là gì?",
+    "o": [
+      "Chỉ quan tâm đến lợi ích cá nhân.",
+      "Luôn đổ lỗi cho người khác khi mắc sai lầm.",
+      "Tự giác thực hiện bổn phận và chịu trách nhiệm về hành động của mình.",
+      "Làm những gì mình thích mà không cần quan tâm đến hậu quả."
+    ],
+    "a": 2,
+    "e": "Sống có trách nhiệm là tự giác làm tròn bổn phận và dám chịu trách nhiệm về hành động của mình."
+  },
+  {
+    "q": "Thông điệp nào thể hiện đầy đủ nhất ý nghĩa của chủ đề “Tuổi trẻ sống có trách nhiệm – Nghĩ khác, làm khác”?",
+    "o": [
+      "Dám suy nghĩ tích cực, chủ động thay đổi và biến nhận thức đúng đắn thành hành động có ích cho bản thân, gia đình và xã hội.",
+      "Sống khác biệt để khẳng định mình với mọi người.",
+      "Chỉ cần có ước mơ lớn mà không cần hành động.",
+      "Ưu tiên lợi ích cá nhân để đạt được thành công."
+    ],
+    "a": 0,
+    "e": "Chủ đề kết hợp cả nghĩ khác (tích cực, chủ động) lẫn làm khác (hành động có ích cho bản thân, gia đình, xã hội)."
+  },
+  {
+    "q": "Bác Hồ từng căn dặn về tinh thần thực hành và trách nhiệm trong công việc bằng lời dạy nào?",
+    "o": [
+      "“Nói đi đôi với làm.”",
+      "“Thất bại là mẹ thành công.”",
+      "“Có chí thì nên.”",
+      "“Một người vì mọi người.”"
+    ],
+    "a": 0,
+    "e": "“Nói đi đôi với làm” nhấn mạnh lời nói phải gắn với hành động cụ thể."
+  },
+  {
+    "q": "Ngày 26/3/1931 gắn với sự kiện lịch sử nào của tuổi trẻ Việt Nam?",
+    "o": [
+      "Thành lập Đảng Cộng sản Việt Nam.",
+      "Thành lập Đoàn Thanh niên Cộng sản Hồ Chí Minh.",
+      "Thành lập Mặt trận Việt Minh.",
+      "Tổng khởi nghĩa giành chính quyền."
+    ],
+    "a": 1,
+    "e": "Ngày 26/3/1931 là ngày thành lập Đoàn Thanh niên Cộng sản Hồ Chí Minh."
+  },
+  {
+    "q": "Công cuộc Đổi mới được khởi xướng tại Đại hội Đảng lần thứ VI (năm 1986) thể hiện bài học nào phù hợp với chủ đề?",
+    "o": [
+      "Giữ nguyên mọi phương thức dù hoàn cảnh thay đổi.",
+      "Đổi mới tư duy để tìm hướng phát triển phù hợp.",
+      "Chỉ thay đổi khi có áp lực từ bên ngoài.",
+      "Đề cao hành động hơn mọi suy nghĩ."
+    ],
+    "a": 1,
+    "e": "Đổi mới bắt đầu từ đổi mới tư duy, rồi mới đến hành động phù hợp với hoàn cảnh."
+  },
+  {
+    "q": "Nếu những thế hệ trẻ trong lịch sử chỉ có khát vọng nhưng không biến khát vọng thành hành động, điều gì sẽ xảy ra?",
+    "o": [
+      "Khát vọng vẫn tự tạo ra thành quả.",
+      "Những mục tiêu lớn lao khó có thể trở thành hiện thực.",
+      "Trách nhiệm cá nhân không còn cần thiết.",
+      "Xã hội vẫn phát triển mà không cần sự đóng góp."
+    ],
+    "a": 1,
+    "e": "Khát vọng chỉ có giá trị khi được biến thành hành động; không hành động thì mục tiêu lớn khó thành hiện thực."
+  }
+];
   function pzPath(t){
     var a=.2/1.4,b=1-a;
     function edge(x0,y0,x1,y1,nx,ny,s){
